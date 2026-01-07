@@ -12,7 +12,7 @@ include ../mixins/icons
   #lucky-draw
     .title
       //- Pug loader currently does not handle webpack alias so we will use relative path here
-      include ../assets/images/title.svg
+      include ../assets/images/elcatadorlogo.svg
 
     .slot
       .slot__outer
@@ -23,28 +23,28 @@ include ../mixins/icons
       #sunburst.sunburst
         img(src="~@images/sunburst.svg" alt="sunburst")
 
-    button#draw-button.solid-button Draw
+    button#draw-button.solid-button Iniciar
 
   #settings.settings
     #settings-panel.settings__panel
       div.settings__panel__group
-        h1.settings__title Settings
+        h1.settings__title Ajustes
         div.input-group
-          label.input-label(for="name-list") Name List
+          label.input-label(for="name-list") Listado
           textarea.input-field.input-field--textarea(rows="8" placeholder="Separate each name by line break" id="name-list")
 
         div.input-group.input-group--2-column
-          label.input-label(for="remove-from-list") Remove winner from list
+          label.input-label(for="remove-from-list") Eliminar ganador de la lista
           label.input--switch
-            input(type="checkbox" checked="true" id="remove-from-list")
+            input(type="checkbox" checked="true" id="remove-from-list" disabled="true")
             span.slider
 
         div.input-group.input-group--2-column
-          label.input-label(for="enable-sound") Enable sound effect
+          label.input-label(for="enable-sound") Habilitar sonido
           label.input--switch
-            input(type="checkbox" checked="true" id="enable-sound")
+            input(type="checkbox" checked="false" id="enable-sound" disabled="true")
             span.slider
       div.settings__panel__group
-        button#settings-save.solid-button.solid-button Save
-        button#settings-close.solid-button.solid-button--danger Discard and close
+        button#settings-save.solid-button.solid-button Guardar
+        button#settings-close.solid-button.solid-button--danger Cerrar
 
