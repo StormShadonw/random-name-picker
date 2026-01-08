@@ -6,9 +6,9 @@
 }
 
 .title {
-  height: 20%;
+  height: 30%;
   // max-width: $title-width;
-  width: 50%;
+  width: 80%;
   // margin: $title-margin-top 0 $title-margin-bottom 0;
   // position: relative;
   // z-index: $z-index-title; // make sure title on top of sunburst
@@ -31,13 +31,14 @@
 
   svg {
     width: 100%;
-    height: 100%;
+    height: 140%;
     display: flex;
     justify-content: center;
     align-items: center;
     // height: auto;
     // display: block;
   }
+
   path {
     // display: block;
     // transform: scale(0.5);
@@ -98,11 +99,9 @@
   }
 
   &__shadow {
-    background: linear-gradient(
-      180deg,
-      rgba($color-white, 0.1) 0.13%,
-      rgba($color-black, 0.1) 100%
-    );
+    background: linear-gradient(180deg,
+        rgba($color-white, 0.1) 0.13%,
+        rgba($color-black, 0.1) 100%);
     height: 5.625rem;
     width: 100%;
     position: absolute;
@@ -129,7 +128,7 @@
 .reel {
   width: 100%;
 
-  > div {
+  >div {
     height: $reel-item-height;
     font-size: 2.25rem;
     font-weight: bold;
@@ -237,7 +236,7 @@
   pointer-events: none;
   overflow: hidden;
 
-  > img {
+  >img {
     position: absolute;
     top: 50%;
     left: 50%;
